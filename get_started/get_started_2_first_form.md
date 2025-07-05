@@ -56,3 +56,7 @@ Please select all that apply.<br>
 <input type="checkbox" id="2"></input><label for="2">Reading</label><br>
 <label>    This is a paragraph</label><br>
 <input type="checkbox" id="3" checked></input><label for="3">Reading documentations</label><br>
+
+---
+
+With that concept in mind, just repeat with different questions until you are done with your survey and you can convert it.
