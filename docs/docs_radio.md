@@ -15,6 +15,7 @@
 - ``[description]``: multi-line string, every line started by `>`(optional)
 - `()` or `( )`: unchecked checkbox
 - `(x)`: checked checkbox
-- `[aID]`: Answer ID: Identification text of the answer. Allowed chars: Alphanumeric, hyphen (optional)
+- `[aID]`: Answer ID: Identification text of the answer. Allowed chars: Alphanumeric, hyphen (optional). Special `aID`'s:
+	- `other`: a text input will be inserted for users to type other answers
 - `[label]`: Label of the checkbox (optional)
 - `[text]`: Text for Text Block instead of an answer option (optional)
